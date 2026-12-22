@@ -1,3 +1,5 @@
+---
+---
 # AppstroMed – Privacy Policy
 
 **Effective / Last Updated:** December 22, 2026
