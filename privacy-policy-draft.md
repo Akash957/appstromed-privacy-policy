@@ -1,80 +1,96 @@
-# AppstroMed Privacy Policy
+# AppstroMed – Privacy Policy
 
-**Draft for review** · **Effective date** [VERIFY]
+**Review Draft | Last Updated – [VERIFY]**
 
-*Each [VERIFY] marks a statement or detail to confirm before publication.*
+AppstroMed is a healthcare application provided by APPSTRICE TECHNOLOGIES. This Privacy Policy explains how we handle your personal and healthcare information.
 
-This policy explains how AppstroMed handles your personal and health information when you view patient records, make appointments, consult a clinician by video, or book nursing or ambulance services.
+*All items marked [VERIFY] require confirmation before publication.*
 
-The organization responsible for AppstroMed (“we”) is [VERIFY] *legal name of the operator*. The developer listed on Google Play is [VERIFY] *developer name*.
+## Information We Collect
 
-## 1. How we use your information
+[VERIFY] Confirm which information AppstroMed collects.
 
-**Account and profile.** [VERIFY] We use your name, mobile number and patient identifier to connect your account to your hospital records. *[VERIFY] Additional profile fields, their purposes and which details are optional.*
+- Name, email address and mobile number
+- Patient profile and personal details
+- Medical records and prescriptions
+- Hospital and appointment information
+- Video consultation details
+- Nursing and ambulance booking details
+- Pickup and destination addresses
+- Payment verification details
+- Device and application information
 
-**Patient records.** When you open a record, AppstroMed displays health information linked to you. [VERIFY] This can include your appointment history and prescriptions from your clinician. *[VERIFY] Other record types, their sources and how uploaded or downloaded files are handled.*
+## How We Use Your Information
 
-**Appointments.** We use your choice of clinician, date, time and visit type to arrange your appointment. If you describe a health concern when booking, that description can reveal sensitive medical information. *[VERIFY] Who can read the description and what appears in appointment reminders.*
+[VERIFY] Confirm the following purposes.
 
-**Nursing bookings.** We use the service you select, the dates you request and the visit address to arrange nursing care. *[VERIFY] Which patient details, contact information and care instructions the assigned nurse or agency receives.*
+- Manage patient accounts and profiles.
+- Provide access to medical records.
+- Book and manage doctor appointments.
+- Enable video consultations.
+- Process nursing and ambulance bookings.
+- Verify payments.
+- Send service notifications.
+- Provide customer support.
 
-**Ambulance bookings.** We use pickup and destination details to arrange transport. *[VERIFY] Which addresses, coordinates, contact details or medical notes the dispatcher and driver receive.*
+## App Permissions
 
-## 2. Video consultations and device permissions
+[VERIFY] Confirm which permissions are requested and their purposes.
 
-**Live calls.** Your camera and microphone let the clinician see and hear you. Anything you say or show during a consultation can reveal health information. *[VERIFY] Video provider, other participants with access, and any call details collected, such as participant identifiers, connection times and duration.*
+- Camera – Video consultations.
+- Microphone – Audio communication during consultations.
+- Location – Booking and pickup assistance.
+- Photos and files – Medical document uploads.
+- Notifications – Appointment reminders and service updates.
 
-**Recording.** *[VERIFY] Whether AppstroMed, the clinician or a service provider records, transcribes or stores call content. If so, explain the purpose, notice and consent process, who has access and how long the content is kept.*
+## Video Consultations
 
-**Location.** An address you enter tells us where you need service. Entering an address does not by itself give the app permission to track your phone. *[VERIFY] Whether the app uses approximate or precise device location, for what purpose, who receives it, when access stops and whether it continues in the background.*
+[VERIFY] Confirm how audio and video data are processed, whether consultations are recorded or stored, and how patient consent is obtained.
 
-**Your controls.** On Android, go to **Settings → Apps → AppstroMed → Permissions** to review or change access. Denying camera access prevents you from sending live video. Denying microphone access prevents you from sending audio. *[VERIFY] When prompts appear, whether you can still join a call and whether you can enter an address manually if location access is off.*
+## Information Sharing
 
-## 3. Who else can access your data
+[VERIFY] Confirm what information is shared with hospitals, doctors, nursing staff, ambulance providers and other service providers.
 
-**Hospitals and clinicians.** *[VERIFY] Which staff can access your profile, bookings and medical records, why they need access and who controls records held by your hospital.*
+[VERIFY] Confirm whether personal information is used or shared for advertising or commercial purposes.
 
-**Service providers.** *[VERIFY] Identify any hosting, notification, mapping and payment providers. Explain what each receives and why, including any notification content or payment information.*
+## Third-Party Services
 
-**Device data and notifications.** *[VERIFY] Whether we collect device identifiers, push notification tokens, app activity or crash reports, how we use them and how to manage notifications.*
+[VERIFY] Identify the actual third-party services used for video consultations, notifications, payment processing, hosting and other application features. Specify what information each service receives.
 
-**Other disclosures.** *[VERIFY] Any use of analytics or advertising tools, any sale or commercial sharing of data, and circumstances for responding to legal requests. State what is disclosed, to whom and what choices you have.*
+## Data Security
 
-## 4. Security and retention
+[VERIFY] Describe the security measures used to protect personal and medical information against unauthorized access, misuse, alteration or disclosure.
 
-We protect your information using [VERIFY] *safeguards for data in transit and in storage, including any encryption and controls on staff access*. We process it in [VERIFY] *locations and any safeguards for international transfers*.
+## Data Retention
 
-**Retention periods**
+[VERIFY] Specify how long personal information, medical records, booking details, payment information and other collected data are retained, including any applicable legal requirements.
 
-- Account information and bookings — [VERIFY]
-- Health records held by AppstroMed — [VERIFY]
-- Call details and technical logs, if collected — [VERIFY]
+## Account and Data Deletion
 
-*[VERIFY] When each period begins, what happens when it ends and when backup copies expire.*
+[VERIFY] Confirm the account and personal data deletion process.
 
-## 5. Your choices and account deletion
+- In-app deletion option – [VERIFY]
+- Account deletion website – [VERIFY]
+- Identity verification requirements – [VERIFY]
+- Deletion processing time – [VERIFY]
+- Information retained after deletion – [VERIFY]
 
-**Access and corrections.** To ask about getting a copy of your data, correcting a medical record or withdrawing consent, use the privacy contact below. *[VERIFY] Available rights, any identity checks, response times and when to contact your hospital directly.*
+## Children's Privacy
 
-**Deleting your account and associated data.** [VERIFY] You can submit a deletion request in either of these ways.
+[VERIFY] Confirm the minimum age requirement, parental or guardian consent process and how children's healthcare information is handled.
 
-- **In AppstroMed** — [VERIFY] *menu path and confirmation steps.*
-- **On the web** — [VERIFY] *public deletion request URL and instructions.*
+## Changes to This Privacy Policy
 
-**What happens after deletion.** *[VERIFY] What we delete and when, what we retain, how long we retain it and why. Explain separately whether your healthcare provider keeps a copy of your medical record and how you can contact them about it.*
+[VERIFY] Confirm how users are informed about changes to this Privacy Policy and when updates become effective.
 
-## 6. Children and people in your care
+## Contact Us
 
-*[VERIFY] Who may use AppstroMed, whether a parent, guardian or caregiver may manage another person’s care, how authorization is checked and how to request removal of a child’s information.*
+If you have any questions or concerns regarding this Privacy Policy, please contact us.
 
-## 7. Policy updates
+**APPSTRICE TECHNOLOGIES**
 
-*[VERIFY] Where revised policies appear, how you learn of material changes and when they take effect.*
+PIPILAI, JAGADISHPUR HAT,  
+Howrah, West Bengal 711114,  
+India.
 
-## 8. Contact us
-
-For privacy questions, requests or complaints, contact [VERIFY] *responsible team or officer* at [VERIFY] *privacy email address or inquiry form*.
-
-**Postal address** — [VERIFY]
-
-**Complaint escalation** — [VERIFY] *grievance contact and process, if applicable.*
+**Email** – [appstrice.seo123@gmail.com](mailto:appstrice.seo123@gmail.com)
